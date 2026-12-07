@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+
+# Previous version of the site, kept locally for reference
+_legacy-site/
