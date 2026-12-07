@@ -20,11 +20,11 @@ npm run preview    # serve the built site
 
 ## Live site
 
-https://dentelexa-ops.github.io/Dentelexa-Website/
+https://www.dentelexa.com (GitHub Pages; `dentelexa.com` and the old `dentelexa-ops.github.io/Dentelexa-Website/` redirect to it)
 
-Every push to `main` rebuilds and republishes it through GitHub Pages (`.github/workflows/deploy.yml`, about a minute). Progress is under the repo's **Actions** tab.
+Every push to `main` rebuilds and republishes it (`.github/workflows/deploy.yml`, about a minute). Progress is under the repo's **Actions** tab.
 
-To use your own domain: add `public/CNAME` containing the domain, set `PAGES_BASE` in the workflow to `/`, point a `CNAME` DNS record for `www` at `dentelexa-ops.github.io`, then enter the domain under Settings → Pages and tick Enforce HTTPS.
+DNS is at GoDaddy: `www` is a CNAME to `dentelexa-ops.github.io`, and `@` has A records for 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153.
 
 ## Before going live
 

@@ -1,8 +1,6 @@
 # Builds the site and publishes it to GitHub Pages on every push to main.
-# Live at https://dentelexa-ops.github.io/Dentelexa-Website/
-#
-# Using a custom domain later? Add public/CNAME with the domain and change
-# PAGES_BASE below to "/".
+# Live at https://www.dentelexa.com (domain in public/CNAME and Settings → Pages).
+# Without the custom domain the site lives at /Dentelexa-Website/: set PAGES_BASE back to that.
 name: Deploy to GitHub Pages
 
 on:
@@ -20,7 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  PAGES_BASE: /Dentelexa-Website/
+  PAGES_BASE: /
 
 jobs:
   build:
