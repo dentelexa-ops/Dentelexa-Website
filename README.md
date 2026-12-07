@@ -18,6 +18,14 @@ npm run preview    # serve the built site
 
 `dist/` is plain static files: host it on Netlify, Vercel, Cloudflare Pages, S3, or behind the app's Caddy server.
 
+## Live site
+
+https://dentelexa-ops.github.io/Dentelexa-Website/
+
+Every push to `main` rebuilds and republishes it through GitHub Pages (`.github/workflows/deploy.yml`, about a minute). Progress is under the repo's **Actions** tab.
+
+To use your own domain: add `public/CNAME` containing the domain, set `PAGES_BASE` in the workflow to `/`, point a `CNAME` DNS record for `www` at `dentelexa-ops.github.io`, then enter the domain under Settings → Pages and tick Enforce HTTPS.
+
 ## Before going live
 
 Edit `src/config.js`:
